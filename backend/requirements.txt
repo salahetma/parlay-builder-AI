@@ -1,0 +1,30 @@
+# FastAPI and server
+fastapi>=0.109.0
+uvicorn[standard]>=0.27.0
+python-dotenv>=1.0.0
+
+# Database
+sqlalchemy>=2.0.25
+aiosqlite>=0.19.0
+
+# HTTP clients
+httpx>=0.25.0
+requests>=2.31.0
+
+# LLM integrations
+langchain>=0.1.0
+langchain-community>=0.0.13
+ollama>=0.1.6
+
+# Sports data
+nba_api>=1.4.1
+nfl_data_py>=0.3.1
+pandas>=2.2.0
+numpy>=1.26.0
+
+# Scheduling
+apscheduler>=3.10.4
+
+# Utilities
+pydantic>=2.5.3
+pydantic-settings>=2.1.0
